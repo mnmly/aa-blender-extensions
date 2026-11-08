@@ -3,9 +3,6 @@ name: Publish extension repository
 on:
   push:
     branches: [main]
-  # Pick up new upstream releases (e.g. BlenderGIS) without a commit here.
-  schedule:
-    - cron: "17 3 * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [upstream-release]
